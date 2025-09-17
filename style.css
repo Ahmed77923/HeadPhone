@@ -21,7 +21,7 @@ body {
   top: 0;
   right: 0;
   width: 300px;
-  transform: translateY(-690px);
+  transform: translateY(-1990px);
   height: 100vh;
   background-color: red;
   z-index: 12;
@@ -160,7 +160,7 @@ main .icon-left {
   display: flex;
   align-items: center;
   padding: 6rem;
-  transition: all .5s ease;
+  transition: all 0.5s ease;
 }
 
 main .text-side {
@@ -350,7 +350,6 @@ section {
 
 /* taplet */
 @media (max-width: 992px) {
-
   .contener nav ul {
     gap: 1rem;
   }
@@ -409,7 +408,7 @@ section {
   .contener nav ul {
     display: none;
     padding: 1rem 0;
-    
+
     flex-direction: row;
   }
   .contener nav ul li a {
@@ -464,16 +463,24 @@ section {
     flex-direction: column;
     gap: 0.5rem;
   }
-
+  
+  .hero-container {
+    max-width: 60%;
+    margin: auto;
+  }
+  .hero-container img {
+    width: 200px;
+    padding-bottom: 2rem;
+  }
   .contener nav ul {
     flex-direction: column;
     gap: 0.5rem;
     padding: 0;
   }
-.special{
-  display: flex;
-  flex-direction: column;
-}
+  .special {
+    display: flex;
+    flex-direction: column;
+  }
   .contener nav ul li a {
     font-size: 1.2rem;
     margin: 0.3rem 0;
